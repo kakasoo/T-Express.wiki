@@ -7,3 +7,6 @@ Express를 위해 학습한 내용, JS 심화 내용에 대하여 정리합니�
 
 2020-04-30
 - [babel : 왜 export default가 먹히지 않는 거지?](https://github.com/kakasoo/T-Express/wiki/babel-:-%EC%99%9C-export-default%EA%B0%80-%EB%A8%B9%ED%9E%88%EC%A7%80-%EC%95%8A%EB%8A%94-%EA%B1%B0%EC%A7%80%3F)
+
+2020-05-02
+- [express 내부 작동 원리에 관한 좋은 글](https://www.sohamkamani.com/blog/2018/05/30/understanding-how-expressjs-works/#creating-a-new-route)
