@@ -71,3 +71,10 @@ console.log(student2 instanceof Student); // true
 student2에는 반환형과 상관없이, 어떠한 객체가 만들어져 있는데, 이는 Student의 instance이다.
 
 앞서 new 연산자의 정의와 일맥상통한다.
+
+---
+### 21-05-02
+새로 발견한 사실인데, prototype으로 상속한 경우에는 말 그대로 상속만이 이루어지지만,  
+new를 사용한 경우에는 실제 생성까지 이루어진다.  
+http.ServerResponse ( http 모듈 )을 상속받아 custom Response를 만드려고 하는 경우 실질적으로 생성하는 것은 사용자의 요청이 있을 경우이기 때문에, 생성을 미리 해서는 안 된다.  
+따라서 prototype을 사용하는 것이 더 적합해보인다. :)
